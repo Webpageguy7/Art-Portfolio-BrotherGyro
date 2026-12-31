@@ -3,3 +3,10 @@
 * {
 	font-family: Arial;
 }
+
+JustAnotherDay {
+	width: auto;
+	height: auto;
+	object-position: center;
+	object-fit: cover;
+}
